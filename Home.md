@@ -37,3 +37,4 @@ Enviar para o repositório
 ```
 git push origin task-id
 ```
+Crie o pull request
