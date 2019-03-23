@@ -25,3 +25,10 @@ Atualize a branch develop
 git checkout develop
 git pull --rebase
 ```
+
+
+```
+git checkout task-id
+git rebase develop
+git push origin task-id
+```
