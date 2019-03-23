@@ -26,9 +26,14 @@ git checkout develop
 git pull --rebase
 ```
 
+Levar as atualizações para task
 
 ```
 git checkout task-id
 git rebase develop
+```
+
+Enviar para o repositório
+```
 git push origin task-id
 ```
