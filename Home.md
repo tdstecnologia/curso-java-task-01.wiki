@@ -1,9 +1,14 @@
 
 
-Fluxo de Versionamento
+## Fluxo de Versionamento
 
+
+### TASK-FLOW
 
 `
 git checkout develop
-git checkout -b feature-id
+
+git pull --rebase
+
+git checkout -b task-id
 `
