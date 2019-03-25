@@ -18,7 +18,9 @@ git checkout -b task-id
 
 Realize os commits seguindo o padrão:
 
-`git commit -m "[task-id] - Descrição da tarefa"`
+```
+git commit -m "[task-id] - Descrição da tarefa"
+```
 
 Atualize a branch develop
 ```
