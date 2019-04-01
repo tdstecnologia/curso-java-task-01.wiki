@@ -16,9 +16,10 @@ git checkout -b task-id
 
 ```
 
-Realize os commits seguindo o padrão:
+Após concluir o desenvolvimento da tarefa
 
 ```
+git add .
 git commit -m "[task-id] - Descrição da tarefa"
 ```
 
