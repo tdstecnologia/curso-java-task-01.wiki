@@ -29,15 +29,17 @@ git checkout develop
 git pull --rebase
 ```
 
-Levar as atualizações para task
+Utualize sua task
 
 ```
 git checkout task-id
 git rebase develop
 ```
 
-Enviar para o repositório
+Faça o envio para o repositório
 ```
 git push origin task-id
 ```
-Crie o pull request
+
+
+Crie um pull request e aguarde ser aprovado.
